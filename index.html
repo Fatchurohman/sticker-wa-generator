@@ -6,8 +6,8 @@
     
     <!-- Meta Tag untuk Google Search Console & SEO -->
     <title>WA Sticker Studio Pro | Generator Stiker WhatsApp HD Online Gratis</title>
-    <meta name="description" content="Buat stiker WhatsApp HD keren, transparan, dan full size secara gratis online. Dilengkapi efek teks 3D, kustomisasi font atraktif, garis tepi, dan background balon kata khas WA.">
-    <meta name="keywords" content="stiker wa, whatsapp sticker maker, generator stiker wa, stiker wa full size, stiker teks wa, stixpro, fatur62, pembuat stiker whatsapp online">
+    <meta name="description" content="Buat stiker WhatsApp HD keren, transparan, dan full size secara gratis online. Dilengkapi koleksi Stiker Mewah dark-luxury, efek teks 3D, kustomisasi font atraktif, garis tepi, dan background balon kata khas WA.">
+    <meta name="keywords" content="stiker wa, whatsapp sticker maker, generator stiker wa, stiker wa full size, stiker mewah wa, stiker teks wa, stixpro, fatur62, pembuat stiker whatsapp online">
     <meta name="author" content="fatur62">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://stixpro.app/">
@@ -15,12 +15,12 @@
     <!-- Open Graph / Meta Sosial -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="WA Sticker Studio Pro | Generator Stiker WA HD">
-    <meta property="og:description" content="Bikin stiker teks WhatsApp keren transparan full size tanpa aplikasi tambahan langsung dari browser.">
+    <meta property="og:description" content="Bikin stiker WhatsApp keren transparan full size termasuk koleksi Stiker Mewah dark-luxury langsung dari browser.">
     <meta property="og:site_name" content="STIXPRO">
 
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Import Google Fonts (Tambahan 5 Font Atraktif Baru) -->
-    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Bungee&family=Chewy&family=Creepster&family=Fredoka+One&family=Fredoka:wght@600&family=Luckiest+Guy&family=Montserrat:wght@900&family=Permanent+Marker&family=Press+Start+2P&family=Righteous&family=Rubik+Glitch&family=Shrikhand&family=Titan+One&display=swap" rel="stylesheet">
+    <!-- Import Google Fonts (Termasuk Montserrat 600, 700, 900 untuk Stiker Mewah) -->
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Bungee&family=Chewy&family=Creepster&family=Fredoka+One&family=Fredoka:wght@600&family=Luckiest+Guy&family=Montserrat:wght@600;700;900&family=Permanent+Marker&family=Press+Start+2P&family=Righteous&family=Rubik+Glitch&family=Shrikhand&family=Titan+One&display=swap" rel="stylesheet">
     
     <style>
         @keyframes blink {
@@ -45,20 +45,57 @@
             background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
             background-color: #111827;
         }
+        /* Scrollbar halus untuk daftar preset & kategori di HP */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .luxury-scroll::-webkit-scrollbar {
+            width: 5px;
+        }
+        .luxury-scroll::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 999px;
+        }
+        .luxury-scroll::-webkit-scrollbar-thumb {
+            background: rgba(245, 223, 152, 0.35);
+            border-radius: 999px;
+        }
+        .preset-card {
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+        }
+        .preset-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 18% 15%, rgba(255, 248, 220, 0.22), transparent 58%);
+            pointer-events: none;
+        }
+        .preset-card:active {
+            transform: scale(0.97);
+        }
+        .preset-card-active {
+            box-shadow: 0 0 0 2px #f5df98, 0 8px 20px rgba(245, 223, 152, 0.25);
+        }
     </style>
 </head>
 <body class="bg-gradient-to-br from-gray-950 via-slate-900 to-indigo-950 text-gray-100 min-h-screen font-sans antialiased flex flex-col justify-between selection:bg-indigo-500 selection:text-white">
 
     <!-- HEADER MEWAH & IDENTITAS -->
     <header class="w-full border-b border-white/10 glass-panel sticky top-0 z-50 px-4 py-3 shadow-2xl">
-        <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-4">
+        <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-3">
             <div class="flex items-center space-x-3">
                 <div class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-indigo-600 to-pink-500 flex items-center justify-center shadow-lg shadow-indigo-500/30">
                     <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
                 </div>
                 <div>
-                    <h1 class="text-xl font-extrabold tracking-wider bg-gradient-to-r from-white via-indigo-200 to-pink-300 bg-clip-text text-transparent">STIXPRO <span class="text-xs uppercase tracking-widest px-2 py-0.5 bg-indigo-500/20 border border-indigo-500/30 text-indigo-300 rounded-full ml-1">WA Edition</span></h1>
-                    <p class="text-xs text-gray-400">Full-Size HD Sticker Generator</p>
+                    <h1 class="text-lg sm:text-xl font-extrabold tracking-wider bg-gradient-to-r from-white via-indigo-200 to-pink-300 bg-clip-text text-transparent">STIXPRO <span class="text-[10px] sm:text-xs uppercase tracking-widest px-2 py-0.5 bg-indigo-500/20 border border-indigo-500/30 text-indigo-300 rounded-full ml-1">WA Edition</span></h1>
+                    <p class="text-[11px] sm:text-xs text-gray-400">Full-Size HD Sticker Generator</p>
                 </div>
             </div>
 
@@ -70,12 +107,82 @@
         </div>
     </header>
 
+    <!-- NAVIGASI TAB MODE -->
+    <div class="max-w-5xl w-full mx-auto px-4 md:px-6 pt-4 md:pt-6">
+        <div class="glass-panel p-1.5 rounded-2xl grid grid-cols-2 gap-1.5 shadow-xl">
+            <button id="tabLuxuryBtn" type="button" class="py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold tracking-wide transition duration-200 flex items-center justify-center gap-2 bg-gradient-to-r from-[#3c2c0a] via-[#594112] to-[#2a1f07] text-[#f5df98] border border-[#f5df98]/40 shadow-lg shadow-amber-900/30">
+                <span>✨</span>
+                <span>Stiker Mewah</span>
+                <span class="text-[10px] px-1.5 py-0.5 rounded-full bg-[#f5df98]/15 text-[#f5df98] border border-[#f5df98]/30 hidden sm:inline">30 Preset</span>
+            </button>
+            <button id="tabTextBtn" type="button" class="py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold tracking-wide transition duration-200 flex items-center justify-center gap-2 text-gray-400 hover:text-white hover:bg-white/5 border border-transparent">
+                <span>✏️</span>
+                <span>Editor Teks WA</span>
+            </button>
+        </div>
+    </div>
+
     <!-- KONTEN UTAMA -->
     <main class="max-w-5xl w-full mx-auto p-4 md:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6 my-auto">
         
-        <!-- KOLOM KIRI: EDITOR TEKS STIKER -->
-        <div class="lg:col-span-7 flex flex-col space-y-6">
-            <section class="glass-panel rounded-3xl p-5 md:p-6 shadow-2xl flex flex-col space-y-4">
+        <!-- KOLOM KIRI: PANEL EDITOR (STIKER MEWAH / EDITOR TEKS) -->
+        <div class="lg:col-span-7 order-2 lg:order-1 flex flex-col space-y-6">
+
+            <!-- PANEL 1: STIKER MEWAH (DARK-LUXURY) -->
+            <section id="luxuryPanel" class="glass-panel rounded-3xl p-4 sm:p-6 shadow-2xl flex flex-col space-y-5 border border-[#f5df98]/20">
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3">
+                    <h2 class="text-base sm:text-lg font-bold text-[#f5df98] flex items-center gap-2">
+                        <span>👑</span>
+                        <span>Koleksi Stiker Mewah</span>
+                    </h2>
+                    <span class="text-[11px] text-amber-200/70 bg-amber-500/10 border border-amber-400/20 px-2.5 py-0.5 rounded-full">Ketuk preset / Edit sendiri</span>
+                </div>
+
+                <!-- Filter Kategori (Scroll Horizontal di HP) -->
+                <div id="luxuryCategoryBar" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+
+                <!-- Grid 30 Preset Stiker Mewah -->
+                <div id="luxuryPresetGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 max-h-[340px] sm:max-h-[380px] overflow-y-auto pr-1 luxury-scroll">
+                    <!-- Diisi otomatis via JS -->
+                </div>
+
+                <!-- Editor Kustomisasi Stiker Mewah -->
+                <div class="pt-3 border-t border-white/10 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-xs font-bold uppercase tracking-wider text-[#f5df98]">Edit Stiker Mewah Sendiri</h3>
+                        <span class="text-[11px] text-gray-400">Live Preview</span>
+                    </div>
+
+                    <div class="grid grid-cols-12 gap-2.5">
+                        <div class="col-span-3 space-y-1">
+                            <label for="luxEmojiInput" class="text-[11px] font-semibold uppercase tracking-wider text-amber-200/80">Emoji</label>
+                            <input id="luxEmojiInput" type="text" value="☀️" maxlength="6" class="w-full bg-gray-900/90 border border-[#f5df98]/25 rounded-xl px-2 py-2.5 text-center text-xl focus:outline-none focus:ring-2 focus:ring-[#f5df98]/60">
+                        </div>
+                        <div class="col-span-9 space-y-1">
+                            <label for="luxTitleInput" class="text-[11px] font-semibold uppercase tracking-wider text-amber-200/80">Judul Emas (Kapital)</label>
+                            <input id="luxTitleInput" type="text" value="SELAMAT PAGI" maxlength="28" placeholder="Ketik judul..." class="w-full bg-gray-900/90 border border-[#f5df98]/25 rounded-xl px-3.5 py-2.5 text-[#f5df98] font-bold uppercase placeholder-gray-500 text-sm focus:outline-none focus:ring-2 focus:ring-[#f5df98]/60">
+                        </div>
+                    </div>
+
+                    <div class="space-y-1">
+                        <label for="luxSubInput" class="text-[11px] font-semibold uppercase tracking-wider text-amber-200/80">Subteks Bawah</label>
+                        <input id="luxSubInput" type="text" value="Semangat hari ini!" maxlength="42" placeholder="Ketik keterangan singkat..." class="w-full bg-gray-900/90 border border-white/10 rounded-xl px-3.5 py-2.5 text-amber-50 placeholder-gray-500 text-sm focus:outline-none focus:ring-2 focus:ring-[#f5df98]/60">
+                    </div>
+
+                    <!-- Pilihan 6 Tema Warna Kartu -->
+                    <div class="space-y-2">
+                        <label class="text-[11px] font-semibold uppercase tracking-wider text-amber-200/80">Tema Warna Kartu (6 Pilihan)</label>
+                        <div id="luxuryThemePicker" class="grid grid-cols-3 sm:grid-cols-6 gap-2">
+                            <!-- Diisi otomatis via JS -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PANEL 2: EDITOR TEKS STIKER (FITUR ASLI UTUH) -->
+            <section id="textPanel" class="hidden glass-panel rounded-3xl p-5 md:p-6 shadow-2xl flex flex-col space-y-4">
                 <h2 class="text-lg font-bold text-white flex items-center gap-2 border-b border-white/10 pb-3">
                     <svg class="w-5 h-5 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
                     Editor Teks Stiker
@@ -135,7 +242,7 @@
                     </div>
                     <div class="flex items-center gap-3">
                         <input type="range" id="rotationRange" min="-180" max="180" value="0" class="w-full accent-pink-500 bg-gray-800 rounded-lg h-2 cursor-pointer">
-                        <button id="resetRotation" class="text-[10px] bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-lg text-gray-300 transition">Reset</button>
+                        <button id="resetRotation" type="button" class="text-[10px] bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-lg text-gray-300 transition">Reset</button>
                     </div>
                 </div>
 
@@ -175,47 +282,56 @@
             </section>
         </div>
 
-        <!-- KOLOM KANAN: PREVIEW & DOWNLOAD -->
-        <div class="lg:col-span-5 flex flex-col space-y-6">
-            <section class="glass-panel rounded-3xl p-5 md:p-6 shadow-2xl flex flex-col items-center justify-between space-y-5">
-                <h2 class="text-lg font-bold text-white w-full text-left border-b border-white/10 pb-3 flex items-center justify-between">
-                    <span>Preview HD</span>
-                    <span class="text-xs font-mono text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-lg border border-indigo-500/20">Full Size 512px</span>
+        <!-- KOLOM KANAN: PREVIEW & DOWNLOAD (Tampil di Atas pada Layar HP Portrait) -->
+        <div class="lg:col-span-5 order-1 lg:order-2 flex flex-col space-y-6">
+            <section class="glass-panel rounded-3xl p-5 md:p-6 shadow-2xl flex flex-col items-center justify-between space-y-4 lg:sticky lg:top-24">
+                <h2 class="text-base sm:text-lg font-bold text-white w-full text-left border-b border-white/10 pb-3 flex items-center justify-between">
+                    <span id="previewTitle">Preview Stiker Mewah</span>
+                    <span class="text-[11px] font-mono text-indigo-300 bg-indigo-500/10 px-2.5 py-1 rounded-lg border border-indigo-500/20">PNG 512px</span>
                 </h2>
 
                 <!-- Canvas Container -->
                 <div class="relative p-3 canvas-bg rounded-2xl border border-white/10 shadow-2xl flex items-center justify-center overflow-hidden">
-                    <canvas id="stickerCanvas" width="1024" height="1024" class="w-64 h-64 sm:w-72 sm:h-72 object-contain rounded-xl"></canvas>
+                    <canvas id="stickerCanvas" width="1024" height="1024" class="w-56 h-56 sm:w-72 sm:h-72 object-contain rounded-xl"></canvas>
                 </div>
 
                 <!-- Tombol Download -->
-                <button id="downloadBtn" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white font-bold tracking-wide shadow-lg shadow-indigo-600/30 hover:shadow-indigo-600/50 hover:scale-[1.02] active:scale-[0.98] transition duration-200 flex items-center justify-center space-x-2 cursor-pointer">
+                <button id="downloadBtn" type="button" class="w-full py-3.5 sm:py-4 px-5 rounded-2xl bg-gradient-to-r from-amber-600 via-yellow-600 to-amber-700 text-white font-bold text-sm sm:text-base tracking-wide shadow-lg shadow-amber-600/30 hover:shadow-amber-500/50 hover:scale-[1.02] active:scale-[0.98] transition duration-200 flex items-center justify-center space-x-2 cursor-pointer">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
-                    <span>DOWNLOAD STIKER WA (FULL SIZE)</span>
+                    <span id="downloadBtnText">DOWNLOAD STIKER WA (512PX)</span>
                 </button>
+
+                <p class="text-[11px] text-center text-gray-400 leading-relaxed">
+                    Tips WA: Buka chat &rarr; Ikon Stiker &rarr; <strong class="text-gray-200">Buat (+)</strong> &rarr; Pilih file PNG hasil download (otomatis transparan).
+                </p>
             </section>
         </div>
     </main>
+
+    <!-- TOAST NOTIFIKASI RINGAN -->
+    <div id="toastBox" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-gray-900/95 border border-[#f5df98]/40 text-[#f5df98] text-xs font-semibold shadow-2xl opacity-0 pointer-events-none transition-opacity duration-300">
+        Stiker berhasil diunduh!
+    </div>
 
     <!-- SECTION DESKRIPSI UNTUK GOOGLE SEARCH CONSOLE & SEO -->
     <article class="max-w-5xl w-full mx-auto px-4 md:px-6 my-6 text-gray-300">
         <div class="glass-panel rounded-3xl p-6 md:p-8 space-y-4 border border-white/10">
             <h2 class="text-xl font-bold text-indigo-300 border-b border-white/10 pb-2">Tentang WA Sticker Studio Pro (STIXPRO)</h2>
             <p class="text-sm leading-relaxed text-gray-300">
-                <strong>WA Sticker Studio Pro (STIXPRO)</strong> adalah aplikasi pembuat stiker WhatsApp berbasis web gratis yang dirancang oleh <strong>fatur62</strong>. Web app ini memungkinkan Anda membuat stiker teks berkualitas HD (512x512 piksel) berformat PNG transparan yang siap diunggah ke aplikasi WhatsApp tanpa buram atau terpotong.
+                <strong>WA Sticker Studio Pro (STIXPRO)</strong> adalah aplikasi pembuat stiker WhatsApp berbasis web gratis yang dirancang oleh <strong>fatur62</strong>. Web app ini memungkinkan Anda membuat stiker teks maupun koleksi <strong>Stiker Mewah</strong> bergaya kartu <em>dark-luxury</em> berkualitas HD (512x512 piksel) berformat PNG transparan yang siap langsung diunggah lewat tombol <em>Stiker &gt; Buat (+)</em> bawaan WhatsApp tanpa aplikasi Play Store tambahan.
             </p>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
                 <div class="bg-black/30 p-4 rounded-2xl border border-white/5">
-                    <h3 class="text-sm font-semibold text-pink-400 mb-1">Kustomisasi Font Lengkap</h3>
-                    <p class="text-xs text-gray-400">Pilih beragam koleksi font unik, mulai dari gaya komik, kartun, hingga gaya retro yang estetik.</p>
+                    <h3 class="text-sm font-semibold text-amber-300 mb-1">30 Preset Stiker Mewah</h3>
+                    <p class="text-xs text-gray-400">Koleksi kartu elegan bergaya dark-luxury dengan 6 tema warna serta editor bebas untuk emoji, judul emas, dan subteks.</p>
                 </div>
                 <div class="bg-black/30 p-4 rounded-2xl border border-white/5">
-                    <h3 class="text-sm font-semibold text-indigo-400 mb-1">Pengaturan Garis Tepi HD</h3>
-                    <p class="text-xs text-gray-400">Atur ketebalan stroke/garis tepi teks secara presisi agar stiker terlihat menonjol di latar obrolan WA.</p>
+                    <h3 class="text-sm font-semibold text-pink-400 mb-1">Kustomisasi Font &amp; Garis Tepi</h3>
+                    <p class="text-xs text-gray-400">Pilih beragam koleksi font unik dan atur ketebalan stroke/garis tepi serta rotasi agar stiker menonjol di obrolan WA.</p>
                 </div>
                 <div class="bg-black/30 p-4 rounded-2xl border border-white/5">
-                    <h3 class="text-sm font-semibold text-emerald-400 mb-1">Format Standar WA</h3>
-                    <p class="text-xs text-gray-400">Hasil download berupa gambar PNG rasio 1:1 transparan dengan resolusi ekspor presisi 512x512px.</p>
+                    <h3 class="text-sm font-semibold text-emerald-400 mb-1">Format Standar WA 512px</h3>
+                    <p class="text-xs text-gray-400">Hasil download berupa gambar PNG rasio 1:1 berlatar transparan dengan resolusi ekspor presisi 512x512px.</p>
                 </div>
             </div>
         </div>
@@ -230,6 +346,18 @@
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             try {
+                // === ELEMEN MODE & UMUM ===
+                const tabLuxuryBtn = document.getElementById('tabLuxuryBtn');
+                const tabTextBtn = document.getElementById('tabTextBtn');
+                const luxuryPanel = document.getElementById('luxuryPanel');
+                const textPanel = document.getElementById('textPanel');
+                const previewTitle = document.getElementById('previewTitle');
+                const downloadBtn = document.getElementById('downloadBtn');
+                const downloadBtnText = document.getElementById('downloadBtnText');
+                const canvas = document.getElementById('stickerCanvas');
+                const toastBox = document.getElementById('toastBox');
+
+                // === ELEMEN EDITOR TEKS (ASLI) ===
                 const textInput = document.getElementById('textInput');
                 const fontSelect = document.getElementById('fontSelect');
                 const fontSizeRange = document.getElementById('fontSizeRange');
@@ -243,14 +371,164 @@
                 const strokeColorInput = document.getElementById('strokeColor');
                 const bgColorInput = document.getElementById('bgColor');
                 const bgShapeSelect = document.getElementById('bgShape');
-                const downloadBtn = document.getElementById('downloadBtn');
-                const canvas = document.getElementById('stickerCanvas');
-                
+
+                // === ELEMEN STIKER MEWAH ===
+                const luxuryCategoryBar = document.getElementById('luxuryCategoryBar');
+                const luxuryPresetGrid = document.getElementById('luxuryPresetGrid');
+                const luxuryThemePicker = document.getElementById('luxuryThemePicker');
+                const luxEmojiInput = document.getElementById('luxEmojiInput');
+                const luxTitleInput = document.getElementById('luxTitleInput');
+                const luxSubInput = document.getElementById('luxSubInput');
+
                 if (!canvas) return;
                 const ctx = canvas.getContext('2d', { alpha: true });
-
                 ctx.imageSmoothingEnabled = true;
                 ctx.imageSmoothingQuality = 'high';
+
+                // === DATA 6 TEMA WARNA KARTU DARK-LUXURY ===
+                const LUXURY_THEMES = {
+                    gold: {
+                        id: 'gold',
+                        name: 'Gold',
+                        from: '#3c2c0a',
+                        to: '#1b1406',
+                        borderStart: 'rgba(245, 223, 152, 0.92)',
+                        borderEnd: 'rgba(180, 134, 42, 0.35)',
+                        glow: 'rgba(245, 223, 152, 0.55)',
+                        sheen: 'rgba(245, 223, 152, 0.28)'
+                    },
+                    emerald: {
+                        id: 'emerald',
+                        name: 'Emerald',
+                        from: '#0b3b2c',
+                        to: '#071e17',
+                        borderStart: 'rgba(110, 231, 183, 0.88)',
+                        borderEnd: 'rgba(16, 185, 129, 0.32)',
+                        glow: 'rgba(52, 211, 153, 0.50)',
+                        sheen: 'rgba(167, 243, 208, 0.24)'
+                    },
+                    crimson: {
+                        id: 'crimson',
+                        name: 'Crimson',
+                        from: '#4a121b',
+                        to: '#20090d',
+                        borderStart: 'rgba(253, 164, 175, 0.88)',
+                        borderEnd: 'rgba(225, 29, 72, 0.34)',
+                        glow: 'rgba(251, 113, 133, 0.52)',
+                        sheen: 'rgba(254, 205, 211, 0.24)'
+                    },
+                    coffee: {
+                        id: 'coffee',
+                        name: 'Coffee',
+                        from: '#3f2714',
+                        to: '#1c1209',
+                        borderStart: 'rgba(245, 202, 146, 0.88)',
+                        borderEnd: 'rgba(180, 114, 56, 0.34)',
+                        glow: 'rgba(217, 154, 86, 0.52)',
+                        sheen: 'rgba(253, 224, 182, 0.25)'
+                    },
+                    indigo: {
+                        id: 'indigo',
+                        name: 'Indigo',
+                        from: '#172554',
+                        to: '#0c142c',
+                        borderStart: 'rgba(165, 180, 252, 0.90)',
+                        borderEnd: 'rgba(79, 70, 229, 0.35)',
+                        glow: 'rgba(129, 140, 248, 0.52)',
+                        sheen: 'rgba(199, 210, 254, 0.24)'
+                    },
+                    violet: {
+                        id: 'violet',
+                        name: 'Violet',
+                        from: '#3b1754',
+                        to: '#1b0b28',
+                        borderStart: 'rgba(216, 180, 254, 0.90)',
+                        borderEnd: 'rgba(147, 51, 234, 0.35)',
+                        glow: 'rgba(192, 132, 252, 0.52)',
+                        sheen: 'rgba(233, 213, 255, 0.24)'
+                    }
+                };
+
+                // === DATA 30 PRESET STIKER MEWAH (5 KATEGORI) ===
+                const LUXURY_PRESETS = [
+                    // Sapaan (6)
+                    { id: 1, category: 'Sapaan', emoji: '☀️', title: 'SELAMAT PAGI', sub: 'Semangat hari ini!', theme: 'gold' },
+                    { id: 2, category: 'Sapaan', emoji: '🕌', title: 'ASSALAMUALAIKUM', sub: 'Salam sejahtera', theme: 'emerald' },
+                    { id: 3, category: 'Sapaan', emoji: '🤲', title: "WA'ALAIKUMSALAM", sub: 'Warahmatullah', theme: 'emerald' },
+                    { id: 4, category: 'Sapaan', emoji: '🙏', title: 'MONGGO BRO', sub: 'Silakan merapat', theme: 'gold' },
+                    { id: 5, category: 'Sapaan', emoji: '✨', title: 'MATUR NUWUN', sub: 'Terima kasih banyak', theme: 'violet' },
+                    { id: 6, category: 'Sapaan', emoji: '🙋', title: 'HADIR BOS!', sub: 'Siap menyimak', theme: 'indigo' },
+
+                    // Reaksi (6)
+                    { id: 7, category: 'Reaksi', emoji: '🔥', title: 'MANTAP JIWA!', sub: 'Keren poll bro', theme: 'crimson' },
+                    { id: 8, category: 'Reaksi', emoji: '🫡', title: 'SIAP 86!', sub: 'Langsung laksanakan', theme: 'emerald' },
+                    { id: 9, category: 'Reaksi', emoji: '👍', title: 'SETUJU BANGET', sub: 'Sepakat seratus %', theme: 'indigo' },
+                    { id: 10, category: 'Reaksi', emoji: '🤣', title: 'NGAKAK POLL', sub: 'Sumpah kocak banget', theme: 'gold' },
+                    { id: 11, category: 'Reaksi', emoji: '👏', title: 'SALUT BRO!', sub: 'Jempol dua buatmu', theme: 'violet' },
+                    { id: 12, category: 'Reaksi', emoji: '🏆', title: 'TOP MARKOTOP', sub: 'Gak ada lawan!', theme: 'gold' },
+
+                    // Nongkrong (6)
+                    { id: 13, category: 'Nongkrong', emoji: '☕', title: 'NGOPI DULU', sub: 'Biar adem & fokus', theme: 'coffee' },
+                    { id: 14, category: 'Nongkrong', emoji: '🛵', title: 'OTW MELUNCUR', sub: 'Tunggu bentar ya', theme: 'indigo' },
+                    { id: 15, category: 'Nongkrong', emoji: '🚀', title: 'GASKEUN!', sub: 'Jangan kasih kendor', theme: 'crimson' },
+                    { id: 16, category: 'Nongkrong', emoji: '😎', title: 'SANTUY AJA', sub: 'Kalem, aman terkendali', theme: 'emerald' },
+                    { id: 17, category: 'Nongkrong', emoji: '🍜', title: 'MAKAN DULU', sub: 'Isi bensin dulu bro', theme: 'coffee' },
+                    { id: 18, category: 'Nongkrong', emoji: '🌙', title: 'TIM BEGADANG', sub: 'Mata masih melek', theme: 'violet' },
+
+                    // Semangat (6)
+                    { id: 19, category: 'Semangat', emoji: '🌿', title: 'ALHAMDULILLAH', sub: 'Penuh rasa syukur', theme: 'emerald' },
+                    { id: 20, category: 'Semangat', emoji: '💪', title: 'SEMANGAT!', sub: 'Pasti bisa bro', theme: 'crimson' },
+                    { id: 21, category: 'Semangat', emoji: '💚', title: 'SEHAT SELALU', sub: 'Panjang umur & berkah', theme: 'emerald' },
+                    { id: 22, category: 'Semangat', emoji: '🤲', title: 'AAMIIN YRA', sub: 'Semoga terkabul', theme: 'gold' },
+                    { id: 23, category: 'Semangat', emoji: '👑', title: 'SUKSES TERUS', sub: 'Makin jaya & lancar', theme: 'gold' },
+                    { id: 24, category: 'Semangat', emoji: '🧘', title: 'SABAR DULU', sub: 'Tarik napas pelan', theme: 'indigo' },
+
+                    // Kocak (6)
+                    { id: 25, category: 'Kocak', emoji: '🌀', title: 'OTAK LOADING', sub: 'Bentar masih mikir', theme: 'violet' },
+                    { id: 26, category: 'Kocak', emoji: '😱', title: 'WADIDAW!', sub: 'Seriusan nih bro?!', theme: 'crimson' },
+                    { id: 27, category: 'Kocak', emoji: '😅', title: 'WADUH BRO', sub: 'Agak lain ini sih', theme: 'coffee' },
+                    { id: 28, category: 'Kocak', emoji: '🤔', title: 'HMMM...', sub: 'Menarik buat dibahas', theme: 'indigo' },
+                    { id: 29, category: 'Kocak', emoji: '😴', title: 'PAMIT TIDUR', sub: 'Lanjut besok lagi ya', theme: 'violet' },
+                    { id: 30, category: 'Kocak', emoji: '👋', title: 'SAMPAI JUMPA', sub: 'Hati-hati di jalan!', theme: 'gold' }
+                ];
+
+                const LUXURY_CATEGORIES = ['Semua', 'Sapaan', 'Reaksi', 'Nongkrong', 'Semangat', 'Kocak'];
+
+                // === STATE APLIKASI ===
+                let activeMode = 'luxury'; // 'luxury' | 'text'
+                let selectedCategory = 'Semua';
+                let activePresetId = 1;
+                const luxuryState = {
+                    emoji: LUXURY_PRESETS[0].emoji,
+                    title: LUXURY_PRESETS[0].title,
+                    sub: LUXURY_PRESETS[0].sub,
+                    theme: LUXURY_PRESETS[0].theme
+                };
+
+                let toastTimer = null;
+                function showToast(msg) {
+                    if (!toastBox) return;
+                    toastBox.textContent = msg;
+                    toastBox.classList.remove('opacity-0');
+                    toastBox.classList.add('opacity-100');
+                    clearTimeout(toastTimer);
+                    toastTimer = setTimeout(() => {
+                        toastBox.classList.remove('opacity-100');
+                        toastBox.classList.add('opacity-0');
+                    }, 2200);
+                }
+
+                // Helper rounded rect aman untuk semua browser HP
+                function traceRoundedRect(context, x, y, w, h, r) {
+                    const radius = Math.min(r, w / 2, h / 2);
+                    context.beginPath();
+                    context.moveTo(x + radius, y);
+                    context.arcTo(x + w, y, x + w, y + h, radius);
+                    context.arcTo(x + w, y + h, x, y + h, radius);
+                    context.arcTo(x, y + h, x, y, radius);
+                    context.arcTo(x, y, x + w, y, radius);
+                    context.closePath();
+                }
 
                 function wrapText(context, text, maxWidth) {
                     if (!text) return [];
@@ -277,13 +555,181 @@
                     return resultLines;
                 }
 
-                function drawSticker() {
+                // === RENDER STIKER MEWAH (DARK-LUXURY CARD 1024x1024) ===
+                function renderLuxuryToContext(targetCtx, config) {
+                    const W = 1024;
+                    const H = 1024;
+                    const theme = LUXURY_THEMES[config.theme] || LUXURY_THEMES.gold;
+                    const emoji = (config.emoji || '').trim();
+                    const title = (config.title || '').trim().toUpperCase();
+                    const sub = (config.sub || '').trim();
+
+                    targetCtx.clearRect(0, 0, W, H);
+
+                    const pad = 44;
+                    const cardX = pad;
+                    const cardY = pad;
+                    const cardW = W - pad * 2;
+                    const cardH = H - pad * 2;
+                    const cardRadius = 132;
+
+                    // 1. Kartu dasar dengan gradasi gelap elegan & bayangan lembut
+                    targetCtx.save();
+                    const bgGrad = targetCtx.createLinearGradient(cardX, cardY, cardX + cardW, cardY + cardH);
+                    bgGrad.addColorStop(0, theme.from);
+                    bgGrad.addColorStop(1, theme.to);
+
+                    targetCtx.shadowColor = 'rgba(0, 0, 0, 0.55)';
+                    targetCtx.shadowBlur = 32;
+                    targetCtx.shadowOffsetY = 12;
+
+                    traceRoundedRect(targetCtx, cardX, cardY, cardW, cardH, cardRadius);
+                    targetCtx.fillStyle = bgGrad;
+                    targetCtx.fill();
+                    targetCtx.restore();
+
+                    // 2. Efek dalam kartu (kilau lembut kiri atas + vignette mewah)
+                    targetCtx.save();
+                    traceRoundedRect(targetCtx, cardX, cardY, cardW, cardH, cardRadius);
+                    targetCtx.clip();
+
+                    // Kilau lembut di kiri atas
+                    const sheenGrad = targetCtx.createRadialGradient(
+                        cardX + cardW * 0.16,
+                        cardY + cardH * 0.12,
+                        20,
+                        cardX + cardW * 0.16,
+                        cardY + cardH * 0.12,
+                        cardW * 0.72
+                    );
+                    sheenGrad.addColorStop(0, theme.sheen);
+                    sheenGrad.addColorStop(0.45, 'rgba(255, 255, 255, 0.05)');
+                    sheenGrad.addColorStop(1, 'rgba(255, 255, 255, 0)');
+                    targetCtx.fillStyle = sheenGrad;
+                    targetCtx.fillRect(cardX, cardY, cardW, cardH);
+
+                    // Vignette halus sudut kanan bawah untuk kedalaman dark-luxury
+                    const vigGrad = targetCtx.createRadialGradient(
+                        cardX + cardW * 0.88,
+                        cardY + cardH * 0.90,
+                        40,
+                        cardX + cardW * 0.88,
+                        cardY + cardH * 0.90,
+                        cardW * 0.7
+                    );
+                    vigGrad.addColorStop(0, 'rgba(0, 0, 0, 0.35)');
+                    vigGrad.addColorStop(1, 'rgba(0, 0, 0, 0)');
+                    targetCtx.fillStyle = vigGrad;
+                    targetCtx.fillRect(cardX, cardY, cardW, cardH);
+
+                    // Glow lembut di belakang emoji
+                    const emojiOrb = targetCtx.createRadialGradient(W / 2, 340, 15, W / 2, 340, 210);
+                    emojiOrb.addColorStop(0, 'rgba(245, 223, 152, 0.18)');
+                    emojiOrb.addColorStop(0.6, 'rgba(245, 223, 152, 0.05)');
+                    emojiOrb.addColorStop(1, 'rgba(245, 223, 152, 0)');
+                    targetCtx.fillStyle = emojiOrb;
+                    targetCtx.fillRect(cardX, cardY, cardW, cardH);
+
+                    // Bingkai hairline tipis di bagian dalam
+                    traceRoundedRect(targetCtx, cardX + 24, cardY + 24, cardW - 48, cardH - 48, cardRadius - 22);
+                    targetCtx.strokeStyle = 'rgba(245, 223, 152, 0.14)';
+                    targetCtx.lineWidth = 2.5;
+                    targetCtx.stroke();
+
+                    targetCtx.restore();
+
+                    // 3. Garis tepi tipis menyala di pinggir kartu
+                    targetCtx.save();
+                    const borderGrad = targetCtx.createLinearGradient(cardX, cardY, cardX + cardW, cardY + cardH);
+                    borderGrad.addColorStop(0, theme.borderStart);
+                    borderGrad.addColorStop(0.5, 'rgba(245, 223, 152, 0.45)');
+                    borderGrad.addColorStop(1, theme.borderEnd);
+
+                    targetCtx.shadowColor = theme.glow;
+                    targetCtx.shadowBlur = 22;
+                    traceRoundedRect(targetCtx, cardX, cardY, cardW, cardH, cardRadius);
+                    targetCtx.strokeStyle = borderGrad;
+                    targetCtx.lineWidth = 7;
+                    targetCtx.stroke();
+                    targetCtx.restore();
+
+                    // 4. Emoji besar di tengah atas
+                    if (emoji) {
+                        targetCtx.save();
+                        targetCtx.font = '255px "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif';
+                        targetCtx.textAlign = 'center';
+                        targetCtx.textBaseline = 'middle';
+                        targetCtx.shadowColor = 'rgba(0, 0, 0, 0.5)';
+                        targetCtx.shadowBlur = 26;
+                        targetCtx.shadowOffsetY = 12;
+                        targetCtx.fillText(emoji, W / 2, 345);
+                        targetCtx.restore();
+                    }
+
+                    // 5. Judul kapital tebal warna emas (#f5df98) - otomatis menyesuaikan lebar
+                    if (title) {
+                        targetCtx.save();
+                        targetCtx.textAlign = 'center';
+                        targetCtx.textBaseline = 'middle';
+                        const maxTitleWidth = cardW - 110;
+                        let titleSize = 84;
+                        targetCtx.font = `900 ${titleSize}px "Montserrat", sans-serif`;
+
+                        while (targetCtx.measureText(title).width > maxTitleWidth && titleSize > 44) {
+                            titleSize -= 2;
+                            targetCtx.font = `900 ${titleSize}px "Montserrat", sans-serif`;
+                        }
+
+                        // Shadow gelap lembut agar warna emas menyala jelas
+                        targetCtx.shadowColor = 'rgba(0, 0, 0, 0.72)';
+                        targetCtx.shadowBlur = 14;
+                        targetCtx.shadowOffsetY = 5;
+                        targetCtx.fillStyle = '#f5df98';
+                        targetCtx.fillText(title, W / 2, 622);
+                        targetCtx.restore();
+                    }
+
+                    // 6. Garis aksen emas tipis pemisah judul & subteks
+                    targetCtx.save();
+                    const divGrad = targetCtx.createLinearGradient(W / 2 - 140, 0, W / 2 + 140, 0);
+                    divGrad.addColorStop(0, 'rgba(245, 223, 152, 0)');
+                    divGrad.addColorStop(0.5, 'rgba(245, 223, 152, 0.65)');
+                    divGrad.addColorStop(1, 'rgba(245, 223, 152, 0)');
+                    targetCtx.fillStyle = divGrad;
+                    targetCtx.fillRect(W / 2 - 140, 692, 280, 3);
+                    targetCtx.restore();
+
+                    // 7. Subteks elegan di bawah judul
+                    if (sub) {
+                        targetCtx.save();
+                        targetCtx.textAlign = 'center';
+                        targetCtx.textBaseline = 'middle';
+                        const maxSubWidth = cardW - 130;
+                        let subSize = 44;
+                        targetCtx.font = `600 ${subSize}px "Montserrat", "Fredoka", sans-serif`;
+
+                        while (targetCtx.measureText(sub).width > maxSubWidth && subSize > 28) {
+                            subSize -= 2;
+                            targetCtx.font = `600 ${subSize}px "Montserrat", "Fredoka", sans-serif`;
+                        }
+
+                        targetCtx.shadowColor = 'rgba(0, 0, 0, 0.65)';
+                        targetCtx.shadowBlur = 10;
+                        targetCtx.shadowOffsetY = 3;
+                        targetCtx.fillStyle = 'rgba(255, 247, 228, 0.88)';
+                        targetCtx.fillText(sub, W / 2, 764);
+                        targetCtx.restore();
+                    }
+                }
+
+                // === RENDER EDITOR TEKS (LOGIKA ASLI UTUH) ===
+                function drawTextSticker() {
                     try {
                         ctx.clearRect(0, 0, canvas.width, canvas.height);
 
                         const text = textInput ? textInput.value : '';
                         const fontFamily = fontSelect ? fontSelect.value : 'Titan One';
-                        const fontSize = (fontSizeRange ? parseInt(fontSizeRange.value, 10) : 140) * 2; 
+                        const fontSize = (fontSizeRange ? parseInt(fontSizeRange.value, 10) : 140) * 2;
                         const strokeWidth = (strokeWidthRange ? parseInt(strokeWidthRange.value, 10) : 18) * 2;
                         const rotationAngle = rotationRange ? parseInt(rotationRange.value, 10) : 0;
                         const textColor = textColorInput ? textColorInput.value : '#FFFFFF';
@@ -299,7 +745,7 @@
                         ctx.textAlign = 'center';
                         ctx.textBaseline = 'middle';
 
-                        const maxWidth = 940; 
+                        const maxWidth = 940;
                         const lineHeight = fontSize * 1.2;
                         const wrappedLines = wrapText(ctx, text, maxWidth);
                         const totalTextHeight = wrappedLines.length * lineHeight;
@@ -325,8 +771,7 @@
 
                             if (bgShape === 'rounded' || bgShape === 'bubble') {
                                 const radius = 55;
-                                ctx.beginPath();
-                                ctx.roundRect(boxX, boxY, boxWidth, boxHeight, radius);
+                                traceRoundedRect(ctx, boxX, boxY, boxWidth, boxHeight, radius);
                                 ctx.fill();
                                 ctx.stroke();
 
@@ -350,7 +795,7 @@
                         }
 
                         let startY = -(totalTextHeight / 2) + (lineHeight / 2);
-                        
+
                         ctx.save();
                         ctx.lineWidth = strokeWidth;
                         ctx.strokeStyle = strokeColor;
@@ -368,60 +813,288 @@
                         ctx.restore();
 
                         ctx.restore();
-
                     } catch (e) {
-                        console.error("Gagal merender stiker:", e);
+                        console.error("Gagal merender stiker teks:", e);
                     }
                 }
 
+                // === RENDER SESUAI MODE AKTIF ===
+                function renderCurrentCanvas() {
+                    if (activeMode === 'luxury') {
+                        renderLuxuryToContext(ctx, luxuryState);
+                    } else {
+                        drawTextSticker();
+                    }
+                }
+
+                // === EKSPOR PNG 512x512 TRANSPARAN ===
+                function exportCanvasAs512Png(sourceCanvas, filename) {
+                    const exportCanvas = document.createElement('canvas');
+                    exportCanvas.width = 512;
+                    exportCanvas.height = 512;
+                    const exportCtx = exportCanvas.getContext('2d', { alpha: true });
+                    exportCtx.clearRect(0, 0, 512, 512);
+                    exportCtx.imageSmoothingEnabled = true;
+                    exportCtx.imageSmoothingQuality = 'high';
+                    exportCtx.drawImage(sourceCanvas, 0, 0, 512, 512);
+
+                    const link = document.createElement('a');
+                    link.download = filename;
+                    link.href = exportCanvas.toDataURL('image/png');
+                    link.click();
+                }
+
+                function slugify(str) {
+                    return (str || 'stiker')
+                        .toLowerCase()
+                        .replace(/[^a-z0-9]+/g, '-')
+                        .replace(/^-+|-+$/g, '') || 'stiker';
+                }
+
+                // Unduh langsung satu preset tanpa harus scroll ke atas
+                function quickDownloadPreset(preset) {
+                    const offscreen = document.createElement('canvas');
+                    offscreen.width = 1024;
+                    offscreen.height = 1024;
+                    const offCtx = offscreen.getContext('2d', { alpha: true });
+                    offCtx.imageSmoothingEnabled = true;
+                    offCtx.imageSmoothingQuality = 'high';
+                    renderLuxuryToContext(offCtx, preset);
+                    exportCanvasAs512Png(offscreen, `stiker-mewah-${slugify(preset.title)}-fatur62.png`);
+                    showToast(`Unduh "${preset.title}" (512px PNG)`);
+                }
+
+                // === RENDER UI KATEGORI, PRESET & 6 TEMA ===
+                function renderCategoryBar() {
+                    if (!luxuryCategoryBar) return;
+                    luxuryCategoryBar.innerHTML = '';
+
+                    LUXURY_CATEGORIES.forEach(cat => {
+                        const isActive = selectedCategory === cat;
+                        const btn = document.createElement('button');
+                        btn.type = 'button';
+                        btn.className = isActive
+                            ? 'shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#f5df98] text-[#1b1406] shadow-md transition'
+                            : 'shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/5 text-gray-300 border border-white/10 hover:bg-white/10 transition';
+                        btn.textContent = cat === 'Semua' ? `Semua (${LUXURY_PRESETS.length})` : cat;
+                        btn.addEventListener('click', () => {
+                            selectedCategory = cat;
+                            renderCategoryBar();
+                            renderPresetGrid();
+                        });
+                        luxuryCategoryBar.appendChild(btn);
+                    });
+                }
+
+                function renderPresetGrid() {
+                    if (!luxuryPresetGrid) return;
+                    luxuryPresetGrid.innerHTML = '';
+
+                    const filtered = selectedCategory === 'Semua'
+                        ? LUXURY_PRESETS
+                        : LUXURY_PRESETS.filter(p => p.category === selectedCategory);
+
+                    filtered.forEach(preset => {
+                        const theme = LUXURY_THEMES[preset.theme] || LUXURY_THEMES.gold;
+                        const isSelected = activePresetId === preset.id;
+
+                        const card = document.createElement('div');
+                        card.className = `preset-card rounded-2xl p-3 flex flex-col items-center text-center cursor-pointer select-none ${isSelected ? 'preset-card-active' : ''}`;
+                        card.style.background = `linear-gradient(135deg, ${theme.from}, ${theme.to})`;
+                        card.style.border = `1px solid ${theme.borderStart}`;
+
+                        // Tombol download cepat di pojok kanan atas kartu
+                        const dlBtn = document.createElement('button');
+                        dlBtn.type = 'button';
+                        dlBtn.title = `Unduh langsung ${preset.title}`;
+                        dlBtn.className = 'absolute top-2 right-2 w-7 h-7 rounded-full bg-black/45 hover:bg-black/75 border border-white/20 text-[#f5df98] flex items-center justify-center transition z-10';
+                        dlBtn.innerHTML = '<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>';
+                        dlBtn.addEventListener('click', (e) => {
+                            e.stopPropagation();
+                            selectPreset(preset);
+                            quickDownloadPreset(preset);
+                        });
+
+                        const emojiEl = document.createElement('div');
+                        emojiEl.className = 'text-3xl leading-none mb-2 drop-shadow';
+                        emojiEl.textContent = preset.emoji;
+
+                        const titleEl = document.createElement('div');
+                        titleEl.className = 'text-[11px] font-black tracking-wide uppercase text-[#f5df98] leading-tight line-clamp-1 w-full';
+                        titleEl.textContent = preset.title;
+
+                        const subEl = document.createElement('div');
+                        subEl.className = 'text-[10px] text-amber-50/75 mt-0.5 leading-tight line-clamp-1 w-full';
+                        subEl.textContent = preset.sub;
+
+                        card.appendChild(dlBtn);
+                        card.appendChild(emojiEl);
+                        card.appendChild(titleEl);
+                        card.appendChild(subEl);
+
+                        card.addEventListener('click', () => {
+                            selectPreset(preset);
+                        });
+
+                        luxuryPresetGrid.appendChild(card);
+                    });
+                }
+
+                function renderThemePicker() {
+                    if (!luxuryThemePicker) return;
+                    luxuryThemePicker.innerHTML = '';
+
+                    Object.values(LUXURY_THEMES).forEach(theme => {
+                        const isActive = luxuryState.theme === theme.id;
+                        const btn = document.createElement('button');
+                        btn.type = 'button';
+                        btn.className = `rounded-xl py-2 px-2 flex flex-col items-center gap-1 transition cursor-pointer ${isActive ? 'ring-2 ring-[#f5df98] scale-[1.03]' : 'opacity-80 hover:opacity-100'}`;
+                        btn.style.background = `linear-gradient(135deg, ${theme.from}, ${theme.to})`;
+                        btn.style.border = `1px solid ${theme.borderStart}`;
+
+                        const dot = document.createElement('span');
+                        dot.className = 'w-3.5 h-3.5 rounded-full border border-white/40';
+                        dot.style.background = theme.borderStart;
+
+                        const label = document.createElement('span');
+                        label.className = 'text-[10px] font-bold text-[#f5df98] tracking-wide';
+                        label.textContent = theme.name;
+
+                        btn.appendChild(dot);
+                        btn.appendChild(label);
+
+                        btn.addEventListener('click', () => {
+                            luxuryState.theme = theme.id;
+                            renderThemePicker();
+                            renderCurrentCanvas();
+                        });
+
+                        luxuryThemePicker.appendChild(btn);
+                    });
+                }
+
+                function selectPreset(preset) {
+                    activePresetId = preset.id;
+                    luxuryState.emoji = preset.emoji;
+                    luxuryState.title = preset.title;
+                    luxuryState.sub = preset.sub;
+                    luxuryState.theme = preset.theme;
+
+                    if (luxEmojiInput) luxEmojiInput.value = preset.emoji;
+                    if (luxTitleInput) luxTitleInput.value = preset.title;
+                    if (luxSubInput) luxSubInput.value = preset.sub;
+
+                    renderPresetGrid();
+                    renderThemePicker();
+                    renderCurrentCanvas();
+                }
+
+                // === SWITCH TAB MODE ===
+                function switchMode(mode) {
+                    activeMode = mode;
+                    if (mode === 'luxury') {
+                        luxuryPanel.classList.remove('hidden');
+                        textPanel.classList.add('hidden');
+
+                        tabLuxuryBtn.className = 'py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold tracking-wide transition duration-200 flex items-center justify-center gap-2 bg-gradient-to-r from-[#3c2c0a] via-[#594112] to-[#2a1f07] text-[#f5df98] border border-[#f5df98]/40 shadow-lg shadow-amber-900/30';
+                        tabTextBtn.className = 'py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold tracking-wide transition duration-200 flex items-center justify-center gap-2 text-gray-400 hover:text-white hover:bg-white/5 border border-transparent';
+
+                        if (previewTitle) previewTitle.textContent = 'Preview Stiker Mewah';
+                        if (downloadBtn) {
+                            downloadBtn.className = 'w-full py-3.5 sm:py-4 px-5 rounded-2xl bg-gradient-to-r from-amber-600 via-yellow-600 to-amber-700 text-white font-bold text-sm sm:text-base tracking-wide shadow-lg shadow-amber-600/30 hover:shadow-amber-500/50 hover:scale-[1.02] active:scale-[0.98] transition duration-200 flex items-center justify-center space-x-2 cursor-pointer';
+                        }
+                        if (downloadBtnText) downloadBtnText.textContent = 'DOWNLOAD STIKER MEWAH (512PX)';
+                    } else {
+                        luxuryPanel.classList.add('hidden');
+                        textPanel.classList.remove('hidden');
+
+                        tabTextBtn.className = 'py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold tracking-wide transition duration-200 flex items-center justify-center gap-2 bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white border border-white/20 shadow-lg shadow-indigo-600/30';
+                        tabLuxuryBtn.className = 'py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold tracking-wide transition duration-200 flex items-center justify-center gap-2 text-gray-400 hover:text-[#f5df98] hover:bg-white/5 border border-transparent';
+
+                        if (previewTitle) previewTitle.textContent = 'Preview HD';
+                        if (downloadBtn) {
+                            downloadBtn.className = 'w-full py-3.5 sm:py-4 px-5 rounded-2xl bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white font-bold text-sm sm:text-base tracking-wide shadow-lg shadow-indigo-600/30 hover:shadow-indigo-600/50 hover:scale-[1.02] active:scale-[0.98] transition duration-200 flex items-center justify-center space-x-2 cursor-pointer';
+                        }
+                        if (downloadBtnText) downloadBtnText.textContent = 'DOWNLOAD STIKER WA (FULL SIZE)';
+                    }
+                    renderCurrentCanvas();
+                }
+
+                if (tabLuxuryBtn) tabLuxuryBtn.addEventListener('click', () => switchMode('luxury'));
+                if (tabTextBtn) tabTextBtn.addEventListener('click', () => switchMode('text'));
+
+                // === EVENT LISTENER EDITOR STIKER MEWAH ===
+                if (luxEmojiInput) {
+                    luxEmojiInput.addEventListener('input', () => {
+                        luxuryState.emoji = luxEmojiInput.value;
+                        activePresetId = null;
+                        renderPresetGrid();
+                        renderCurrentCanvas();
+                    });
+                }
+                if (luxTitleInput) {
+                    luxTitleInput.addEventListener('input', () => {
+                        luxuryState.title = luxTitleInput.value;
+                        activePresetId = null;
+                        renderPresetGrid();
+                        renderCurrentCanvas();
+                    });
+                }
+                if (luxSubInput) {
+                    luxSubInput.addEventListener('input', () => {
+                        luxuryState.sub = luxSubInput.value;
+                        activePresetId = null;
+                        renderPresetGrid();
+                        renderCurrentCanvas();
+                    });
+                }
+
+                // === EVENT LISTENER EDITOR TEKS (ASLI) ===
                 [textInput, fontSelect, fontSizeRange, strokeWidthRange, rotationRange, textColorInput, strokeColorInput, bgColorInput, bgShapeSelect].forEach(el => {
                     if (el) {
-                        el.addEventListener('input', drawSticker);
-                        el.addEventListener('change', drawSticker);
+                        el.addEventListener('input', renderCurrentCanvas);
+                        el.addEventListener('change', renderCurrentCanvas);
                     }
                 });
 
                 if (resetRotationBtn) {
                     resetRotationBtn.addEventListener('click', () => {
                         if (rotationRange) rotationRange.value = 0;
-                        drawSticker();
+                        renderCurrentCanvas();
                     });
                 }
 
+                // === TOMBOL DOWNLOAD UTAMA ===
                 if (downloadBtn) {
                     downloadBtn.addEventListener('click', () => {
                         try {
-                            drawSticker();
-
-                            const exportCanvas = document.createElement('canvas');
-                            exportCanvas.width = 512;
-                            exportCanvas.height = 512;
-                            const exportCtx = exportCanvas.getContext('2d');
-                            exportCtx.imageSmoothingEnabled = true;
-                            exportCtx.imageSmoothingQuality = 'high';
-                            
-                            exportCtx.drawImage(canvas, 0, 0, 512, 512);
-
-                            const link = document.createElement('a');
-                            link.download = `stiker-wa-fatur62-${Date.now()}.png`;
-                            link.href = exportCanvas.toDataURL('image/png');
-                            link.click();
+                            renderCurrentCanvas();
+                            const filename = activeMode === 'luxury'
+                                ? `stiker-mewah-${slugify(luxuryState.title)}-fatur62.png`
+                                : `stiker-wa-fatur62-${Date.now()}.png`;
+                            exportCanvasAs512Png(canvas, filename);
+                            showToast('Stiker PNG 512px berhasil diunduh!');
                         } catch (err) {
                             alert('Gagal mendownload gambar stiker.');
                         }
                     });
                 }
 
+                // === INISIALISASI ===
+                renderCategoryBar();
+                renderPresetGrid();
+                renderThemePicker();
+
                 if (document.fonts) {
                     document.fonts.ready.then(() => {
-                        drawSticker();
+                        renderCurrentCanvas();
                     });
                     document.fonts.onloadingdone = () => {
-                        drawSticker();
+                        renderCurrentCanvas();
                     };
                 }
-                
-                drawSticker();
+
+                switchMode('luxury');
 
             } catch (initErr) {
                 console.error("Kesalahan inisialisasi script:", initErr);
